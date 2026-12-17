@@ -1,3 +1,4 @@
+<a id="-n8n-automations-repository"><a>
 # 🎱 n8n Automations 
 
 ![n8n Automations Logo](Demonstrative_Images/0/Logo.png)
@@ -15,7 +16,6 @@ Each folder contains a complete workflow (`.json`) ready to be imported into you
 Whether you want to manage your life via Telegram, automate lead qualification, deploy self‑healing pipelines, or generate multimedia content, you'll find a workflow here to kickstart your automation journey.
 
 ---
-
 ## 📑 Table of Contents
 
 - [🎱 n8n Automations Repository](#-n8n-automations-repository)
@@ -24,19 +24,20 @@ Whether you want to manage your life via Telegram, automate lead qualification, 
   - [⚙️ Technical Stack](#️-technical-stack)
   - [🏗️ Repository Structure](#️-repository-structure)
   - [🚀 Automations Showcase](#-automations-showcase)
-    - [1️⃣ Life Manager Telegram Bot](#1️⃣-life-manager-telegram-bot)
-    - [2️⃣ Self‑Healing CI/CD Pipeline](#2️⃣-selfhealing-cicd-pipeline)
-    - [3️⃣ Email Classification \& Auto‑Response Drafting](#3️⃣-email-classification--auto-response-drafting)
-    - [4️⃣ B2B Lead Generation \& Qualification](#4️⃣-b2b-lead-generation--qualification)
-    - [5️⃣ SSL Certificates \& Alerts](#5️⃣-ssl-certificates--alerts)
-    - [6️⃣ Ultimate Multi‑Media Agent Army](#6️⃣-ultimate-multimedia-agent-army)
-    - [7️⃣ Comprehensive SEO Strategy Team](#7️⃣-comprehensive-seo-strategy-team)
-    - [8️⃣ AI Video Twitter/X Spam](#8️⃣-ai-video-twitterx-spam)
-    - [9️⃣ Local System RAG with RDBMS](#9️⃣-local-system-rag-with-rdbms)
-    - [🔟 Client Feedback Form Airtable Analysis](#🔟-client-feedback-form-airtable-analysis)
+    - [1️⃣ Life Manager Telegram Bot](#-life-manager-telegram-bot)
+    - [2️⃣ Self‑Healing CI/CD Pipeline](#-selfhealing-cicd-pipeline)
+    - [3️⃣ Email Classification \& Auto‑Response Drafting](#-email-classification--auto-response-drafting)
+    - [4️⃣ B2B Lead Generation \& Qualification](#-b2b-lead-generation--qualification)
+    - [5️⃣ SSL Certificates \& Alerts](#-ssl-certificates--alerts)
+    - [6️⃣ Ultimate Multi‑Media Agent Army](#-ultimate-multimedia-agent-army)
+    - [7️⃣ Comprehensive SEO Strategy Team](#-comprehensive-seo-strategy-team)
+    - [8️⃣ AI Video Twitter/X Spam](#-ai-video-twitterx-spam)
+    - [9️⃣ Local System RAG with RDBMS](#-local-system-rag-with-rdbms)
+    - [🔟 Client Feedback Form Airtable Analysis](#-client-feedback-form-airtable-analysis)
   - [🐳 Setup \& Deployment](#-setup--deployment)
     - [Running n8n with Docker (Persistent Volumes)](#running-n8n-with-docker-persistent-volumes)
     - [Importing Workflows](#importing-workflows)
+  - [©️ Certification](#-certificate)
   - [📜 License](#-license)
 
 ---
@@ -163,7 +164,7 @@ n8n-Automations/
 ---
 
 ## 🚀 Automations Showcase
-
+<a id="-life-manager-telegram-bot"><a>
 ### 1️. Life Manager Telegram Bot
 
 **Goal:** A Personal Assistant that helps manage your daily life via Telegram Chat. Create Calendar Events, Set Reminders, and Get/Post Task Updates with Prompt.
@@ -177,7 +178,7 @@ n8n-Automations/
 |![Google Calendar](Demonstrative_Images/1/Google_Calendar_Task.png) | ![Telegram Bot](Demonstrative_Images/1/Telegram_Bot_Operator.png) |
 
 ---
-
+<a id="-selfhealing-cicd-pipeline"><a>
 ### 2️. Self‑Healing CI/CD Pipeline
 
 **Goal:** Automate your GitHub CI/CD with Automatic Recovery. When a build fails, the workflow triggers a rollback, notifies the Team via Gmail, and Retries – healing itself.
@@ -191,7 +192,7 @@ n8n-Automations/
 | ![Success](Demonstrative_Images/2/GitHub_Build_Successful.png) | ![Failed](Demonstrative_Images/2/GitHub_Build_Failed.png) | ![Merged](Demonstrative_Images/2/GitHub_Branch_Merged.png) | 
 
 ---
-
+<a id="-email-classification--auto-response-drafting"><a>
 ### 3️. Email Classification & Auto‑Response Drafting
 
 **Goal:** Automatically classify incoming Emails and draft appropriate responses using AI. The classification and drafting are done via Sub‑workflows, and results are sent to a Telegram Bot for Approval or Displaying Results.
@@ -205,7 +206,7 @@ n8n-Automations/
 |![Gmail Pull](Demonstrative_Images/3/Gmail_Email_Pulled.png) | ![Telegram](Demonstrative_Images/3/Telegram_Bot_Classifier.png) |
 
 ---
-
+<a id="-b2b-lead-generation--qualification"><a>
 ### 4️. B2B Lead Generation & Qualification
 
 **Goal:** Automate B2B Lead Generation from web sources, enrich data, and qualify leads using AI. Results are stored in a Google Spreadsheet for easy tracking.
@@ -215,7 +216,7 @@ n8n-Automations/
 | ![Main](Demonstrative_Images/4/Main_Workflow.png) | ![Spreadsheet](Demonstrative_Images/4/Google_Spreadsheet_B2B.png) |
 
 ---
-
+<a id="-ssl-certificates--alerts"><a>
 ### 5️. SSL Certificates & Alerts
 
 **Goal:** Monitor SSL certificate expiry for your domains. When a certificate is about to expire, the workflow sends alerts via Discord Bot, creates a Notion Page with details, and logs the check to a file.
@@ -231,7 +232,7 @@ n8n-Automations/
 *Also includes a JavaScript function `SSL-Health-Assessment.js` for custom logic.*
 
 ---
-
+<a id="-ultimate-multimedia-agent-army"><a>
 ### 6️. Ultimate Multi‑Media Agent Army
 
 **Goal:** A powerhouse of AI tools – Create Documents, Images, Videos, Edit Images, Convert Image to Video, and automatically post to Instagram, X, and TikTok. All orchestrated through a Telegram bot for Multi‑Modal Interaction.
@@ -255,7 +256,7 @@ n8n-Automations/
 **Folder contains individual tool workflows:** `Create_Doc_Tool.json`, `Create_Image_Tool.json`, `Edit_Image_Tool.json`, `Create_Video_Tool.json`, `Image_to_Video_Tool.json`, `Instagram_Post.json`, `X_Post.json`, `Tiktok_Post.json`.
 
 ---
-
+<a id="-comprehensive-seo-strategy-team"><a>
 ### 7️. Comprehensive SEO Strategy Team
 
 **Goal:** Assemble an AI‑powered SEO team – Content Strategists, Keyword Researchers, and Technical SEO Experts – working in a swarm to generate a complete SEO Plan with Execution.
@@ -265,7 +266,7 @@ n8n-Automations/
 | ![Main](Demonstrative_Images/7/Main_Workflow.png) | ![Swarm](Demonstrative_Images/7/SEO_Director_Model_Swarm.png) |
 
 ---
-
+<a id="-ai-video-twitterx-spam"><a>
 ### 8️. AI Video Twitter/X Spam
 
 **Goal:** Generate AI‑generated Video Content (slop) and automatically post it to X (Twitter) at Scheduled Intervals. Perfect for Automated Content Marketing.
@@ -275,7 +276,7 @@ n8n-Automations/
 | ![Main](Demonstrative_Images/8/Main_Workflow.png) | ![X Post](Demonstrative_Images/8/X_Account_AI_Slop_Post.png) |
 
 ---
-
+<a id="-local-system-rag-with-rdbms"><a>
 ### 9️. Local System RAG with RDBMS
 
 **Goal:** Build a Retrieval‑Augmented Generation (RAG) system that queries your Local Database (PostgreSQL/MySQL) and augments prompts with relevant data before sending to an LLM, providing contextually aware responses.
@@ -285,7 +286,7 @@ n8n-Automations/
 | ![Main](Demonstrative_Images/9/Main_Workflow.png) | ![RAG](Demonstrative_Images/9/Local_RAG_System_Utilization.png) |
 
 ---
-
+<a id="-client-feedback-form-airtable-analysis"><a>
 ### 10. Client Feedback Form Airtable Analysis
 
 **Goal:** Collect client feedback via JotForm, store responses in Airtable, and perform AI analysis on the feedback to extract sentiment, key themes, and action items. Notify team via Slack Bot and Outlook Emails.
@@ -355,6 +356,12 @@ docker run -d \
 4. The workflow will be imported; you may need to adjust credentials (e.g., API keys, OAuth tokens) before Activating.
 
 > **Note:** Some workflows depend on external services (Telegram, Google, GitHub, etc.). You will need to set up the corresponding credentials inside n8n’s credential manager before they can run.
+
+---
+<a id="-certificate"><a>
+## ©️ Certification
+
+![n8n cert](https://github.com/Kratugautam99/Wisdom-Primary-Repo/blob/main/Certifications/Images/n8n_Workflow_Automation.jpg)
 
 ---
 
